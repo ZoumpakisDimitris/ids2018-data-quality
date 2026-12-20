@@ -1,0 +1,16 @@
+Label,B
+Benign,88.2812
+DDOS attack-LOIC-UDP,7.0167
+DDoS attacks-LOIC-HTTP,3.3852
+SSH-Bruteforce,0.466
+Infilteration,0.4249
+DDOS attack-HOIC,0.2183
+Bot,0.07
+DoS attacks-GoldenEye,0.0412
+DoS attacks-Hulk,0.036
+Brute Force -XSS,0.0288
+Brute Force -Web,0.0184
+DoS attacks-Slowloris,0.013
+SQL Injection,0.0002
+DoS attacks-SlowHTTPTest,0.0
+FTP-BruteForce,0.0

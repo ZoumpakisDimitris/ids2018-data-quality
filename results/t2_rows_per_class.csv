@@ -1,0 +1,16 @@
+,raw_rows,after_cleaning,quarantined_conflicts,kept_share
+Benign,13484694,10908816,64806,0.809
+DDOS attack-HOIC,686012,198861,0,0.2899
+DDoS attacks-LOIC-HTTP,576191,575364,0,0.9986
+DoS attacks-Hulk,461912,145199,0,0.3143
+Bot,286191,144535,0,0.505
+FTP-BruteForce,193360,47,169745,0.0002
+SSH-Bruteforce,187589,94041,30,0.5013
+Infilteration,161934,127608,31818,0.788
+DoS attacks-SlowHTTPTest,139890,55,0,0.0004
+DoS attacks-GoldenEye,41508,41406,0,0.9975
+DoS attacks-Slowloris,10990,9908,0,0.9015
+DDOS attack-LOIC-UDP,1730,1730,0,1.0
+Brute Force -Web,611,564,13,0.9231
+Brute Force -XSS,230,229,0,0.9957
+SQL Injection,87,79,7,0.908

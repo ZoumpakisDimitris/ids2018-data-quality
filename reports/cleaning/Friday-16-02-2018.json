@@ -1,0 +1,32 @@
+{
+  "day": "Friday-16-02-2018",
+  "file": "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+  "rows_in_file": 1048575,
+  "header_rows": 1,
+  "bad_timestamp_rows": 0,
+  "negative_duration_rows": 0,
+  "rows_after_step1": 1048574,
+  "conflicting_vectors": 0,
+  "conflicting_rows_quarantined": 0,
+  "conflicting_rows_by_label": {},
+  "rows_before_dedup_by_label": {
+    "DoS attacks-Hulk": 461912,
+    "Benign": 446772,
+    "DoS attacks-SlowHTTPTest": 139890
+  },
+  "duplicate_rows_removed": 456657,
+  "rows_kept": 591917,
+  "rows_kept_by_label": {
+    "Benign": 446663,
+    "DoS attacks-Hulk": 145199,
+    "DoS attacks-SlowHTTPTest": 55
+  },
+  "clock_hours_after_ampm_fix": {
+    "8": 27,
+    "9": 63,
+    "10": 115,
+    "11": 34,
+    "12": 52,
+    "13": 591626
+  }
+}

@@ -1,0 +1,15 @@
+Label,Wednesday-14-02-2018,Thursday-15-02-2018,Friday-16-02-2018,Thuesday-20-02-2018,Wednesday-21-02-2018,Thursday-22-02-2018,Friday-23-02-2018,Wednesday-28-02-2018,Thursday-01-03-2018,Friday-02-03-2018
+Bot,0,0,0,0,0,0,0,0,0,286191
+Brute Force -Web,0,0,0,0,0,244,354,0,0,0
+Brute Force -XSS,0,0,0,0,0,79,151,0,0,0
+DDOS attack-HOIC,0,0,0,0,686012,0,0,0,0,0
+DDOS attack-LOIC-UDP,0,0,0,0,1730,0,0,0,0,0
+DDoS attacks-LOIC-HTTP,0,0,0,576191,0,0,0,0,0,0
+DoS attacks-GoldenEye,0,41508,0,0,0,0,0,0,0,0
+DoS attacks-Hulk,0,0,461912,0,0,0,0,0,0,0
+DoS attacks-SlowHTTPTest,0,0,139890,0,0,0,0,0,0,0
+DoS attacks-Slowloris,0,10990,0,0,0,0,0,0,0,0
+FTP-BruteForce,23615,0,0,0,0,0,0,0,0,0
+Infilteration,0,0,0,0,0,0,0,53372,76744,0
+SQL Injection,0,0,0,0,0,31,49,0,0,0
+SSH-Bruteforce,187559,0,0,0,0,0,0,0,0,0

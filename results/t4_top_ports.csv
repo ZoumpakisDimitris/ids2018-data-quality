@@ -1,0 +1,21 @@
+,Dst Port,dup_count
+benign,53,3992613
+benign,443,1992264
+benign,3389,1821425
+benign,80,1689430
+benign,445,705892
+benign,0,235770
+benign,5355,50683
+benign,3128,27990
+benign,137,22653
+benign,67,13375
+attack,80,1784167
+attack,8080,281657
+attack,22,188484
+attack,21,163527
+attack,53,34929
+attack,443,26488
+attack,3389,13617
+attack,445,5412
+attack,135,2524
+attack,0,2520

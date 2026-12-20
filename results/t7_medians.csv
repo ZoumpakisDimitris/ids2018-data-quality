@@ -1,0 +1,8 @@
+Family,Flow Duration,Tot Fwd Pkts,Flow Pkts/s
+Benign,180335.0,4.0,25.322145
+Botnet,10911.5,3.0,642.02515
+Brute force,374705.0,22.0,117.80247
+DDoS,835248.0,3.0,75.98929
+DoS,3.03588e+06,3.0,1.5937788
+Infiltration,30773.5,2.0,115.35689
+Web attack,5.0101775e+06,5.0,4.5635223

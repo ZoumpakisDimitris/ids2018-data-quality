@@ -1,0 +1,31 @@
+{
+  "day": "Wednesday-21-02-2018",
+  "file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+  "rows_in_file": 1048575,
+  "header_rows": 0,
+  "bad_timestamp_rows": 0,
+  "negative_duration_rows": 0,
+  "rows_after_step1": 1048575,
+  "conflicting_vectors": 0,
+  "conflicting_rows_quarantined": 0,
+  "conflicting_rows_by_label": {},
+  "rows_before_dedup_by_label": {
+    "DDOS attack-HOIC": 686012,
+    "Benign": 360833,
+    "DDOS attack-LOIC-UDP": 1730
+  },
+  "duplicate_rows_removed": 487170,
+  "rows_kept": 561405,
+  "rows_kept_by_label": {
+    "Benign": 360814,
+    "DDOS attack-HOIC": 198861,
+    "DDOS attack-LOIC-UDP": 1730
+  },
+  "clock_hours_after_ampm_fix": {
+    "8": 140,
+    "9": 270,
+    "10": 3442,
+    "13": 25,
+    "14": 557528
+  }
+}
